@@ -1,0 +1,17 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+*, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+body {
+  font-family: 'DM Mono', monospace;
+  background: #0e0e0e;
+  color: #e8e2d4;
+  min-height: 100vh;
+  overflow: hidden;
+}
+
+h1, h2 {
+  font-family: 'Fraunces', serif;
+}
